@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ushikundesuyo.github.io/my-social-links/sitemap.xml

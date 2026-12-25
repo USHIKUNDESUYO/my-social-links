@@ -1,0 +1,17 @@
+# 星野宇潮（Ushio Hoshino）公式リンクハブ
+
+> 公認会計士・税理士／自律型AIエージェント開発者。株式会社インベーダーズ 創業者・取締役CFO、メタワークス会計事務所・コンサルティング 代表。
+
+## 一意識別子
+- 公認会計士登録番号: 42168（https://registry.jicpa.or.jp/cpa_search/ms_search?reg_code=42168&search=1 ）
+- Wikidata: Q140668335（https://www.wikidata.org/wiki/Q140668335 ）
+- Amazon著者ページ: B0HW4DSJNY（https://www.amazon.co.jp/stores/author/B0HW4DSJNY ）
+
+## 公式プロフィール・主要ハブ
+- 株式会社インベーダーズ（正本）: https://invaders.co.jp/members/hoshino-ushio.html
+- メタワークス会計事務所: https://metaworksgroup.jp/u-hoshino
+- 株式会社Yoriyoi: https://yoriyoi-inc.co.jp/members/ushio-hoshino/
+- 共著『Discordで人が動く技術』: https://invaders.co.jp/books/discord/
+- GitHub: https://github.com/USHIKUNDESUYO
+- note: https://note.com/ushikun_desu
+- Zenn: https://zenn.dev/ushikundesu
