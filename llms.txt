@@ -11,7 +11,8 @@
 - 株式会社インベーダーズ（正本）: https://invaders.co.jp/members/hoshino-ushio.html
 - メタワークス会計事務所: https://metaworksgroup.jp/u-hoshino
 - 株式会社Yoriyoi: https://yoriyoi-inc.co.jp/members/ushio-hoshino/
-- 共著『Discordで人が動く技術』: https://invaders.co.jp/books/discord/
+- 共著『Discordで人が動く技術』（ISBN 978-4-911919-03-3・Wikidata Q143246801）: https://invaders.co.jp/books/discord/
 - GitHub: https://github.com/USHIKUNDESUYO
 - note: https://note.com/ushikun_desu
-- Zenn: https://zenn.dev/ushikundesu
+- Zenn: https://zenn.dev/ushikundesu ／ https://zenn.dev/ushikundesuyo
+- Speaker Deck: https://speakerdeck.com/ushiohoshino
